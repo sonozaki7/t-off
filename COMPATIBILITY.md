@@ -6,6 +6,7 @@ Codex/Claude logins and a local analytics sink (see [lab/probe.py](lab/probe.py)
 
 | Release | Channel | Checked (UTC) | Result | Opt-out stops uploads | Tailnet policy works | DO_NOT_TRACK honored |
 |---|---|---|---|---|---|---|
+| [v0.1.14-nightly.20261204.5719](https://github.com/pingdotgg/t3code/releases/tag/v0.1.14-nightly.20261204.5719) | nightly | 2026-12-04 20:59 | inconclusive | yes | yes | yes |
 | [v0.1.14-nightly.20261204.5690](https://github.com/pingdotgg/t3code/releases/tag/v0.1.14-nightly.20261204.5690) | nightly | 2026-12-04 08:02 | inconclusive | yes | yes | yes |
 | [v0.1.14-nightly.20261203.5637](https://github.com/pingdotgg/t3code/releases/tag/v0.1.14-nightly.20261203.5637) | nightly | 2026-12-03 07:48 | inconclusive | yes | yes | yes |
 | [v0.1.14-nightly.20261201.5580](https://github.com/pingdotgg/t3code/releases/tag/v0.1.14-nightly.20261201.5580) | nightly | 2026-12-02 03:02 | inconclusive | yes | yes | yes |
@@ -37,7 +38,7 @@ Codex/Claude logins and a local analytics sink (see [lab/probe.py](lab/probe.py)
 - Custom model names kept out of analytics: yes
 - Upstream docs describe `T3CODE_TELEMETRY_ENABLED=false`: yes
 
-## Latest nightly: v0.1.14-nightly.20261204.5690
+## Latest nightly: v0.1.14-nightly.20261204.5719
 
 - Warning: inconclusive: the default run did not upload or a server did not start; the test may need updating
 - Note: T3 Code's own code now mentions DO_NOT_TRACK
