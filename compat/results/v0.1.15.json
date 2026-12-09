@@ -1,7 +1,7 @@
 {
   "tag": "v0.1.15",
   "channel": "stable",
-  "checked_at": "2026-12-08T18:46:01+00:00",
+  "checked_at": "2026-12-09T11:41:28+00:00",
   "platform": "linux-x64",
   "asset": "t3-0.1.15-linux-x64.tar.gz",
   "sha256": "ea80913cdfb6c823614cac110dc86b32dc7a9fb3369cedacea029ef08414e7a4",
@@ -10,7 +10,7 @@
     "us-east-1.aws.edge.axiom.co"
   ],
   "probe": {
-    "t3": "/tmp/t-off-watchdog-2ihbm8o6/v0.1.15/x/t3-0.1.15-linux-x64/t3",
+    "t3": "/tmp/t-off-watchdog-7qxr5rol/v0.1.15/x/t3-0.1.15-linux-x64/t3",
     "fake_identities": {
       "codex_account_id": "acct-FAKE-chatgpt-workspace-0001",
       "openai_user_id": "user-FAKE-openai-0001",
@@ -42,7 +42,7 @@
           "T3CODE_TELEMETRY_ENABLED": "false"
         },
         "status": "ok",
-        "ready_seconds": 1.0,
+        "ready_seconds": 1.5,
         "requests": [],
         "events": [],
         "spans": {
@@ -63,7 +63,7 @@
           "DO_NOT_TRACK": "1"
         },
         "status": "ok",
-        "ready_seconds": 1.0,
+        "ready_seconds": 1.5,
         "requests": [],
         "events": [],
         "spans": {
