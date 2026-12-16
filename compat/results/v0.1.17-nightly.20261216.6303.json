@@ -1,16 +1,16 @@
 {
-  "tag": "v0.1.13-nightly.20261125.5258",
+  "tag": "v0.1.17-nightly.20261216.6303",
   "channel": "nightly",
-  "checked_at": "2026-11-25T21:50:16+00:00",
+  "checked_at": "2026-12-16T08:41:50+00:00",
   "platform": "linux-x64",
-  "asset": "t3-0.1.13-nightly.20261125.5258-linux-x64.tar.gz",
-  "sha256": "b59ad5d6a52cdcd67648227705037084c6fd3e7fef143d69b73d6fa8df872174",
+  "asset": "t3-0.1.17-nightly.20261216.6303-linux-x64.tar.gz",
+  "sha256": "a5be36f675491b26aa3d49f95e5b0842680d27c0625199a43be9b7f99fce3512",
   "binary_endpoints": [
     "ingest.t3.codes",
     "us-east-1.aws.edge.axiom.co"
   ],
   "probe": {
-    "t3": "/tmp/t-off-watchdog-3moc6u38/v0.1.13-nightly.20261125.5258/x/t3-0.1.13-nightly.20261125.5258-linux-x64/t3",
+    "t3": "/tmp/t-off-watchdog-9_o3ia16/v0.1.17-nightly.20261216.6303/x/t3-0.1.17-nightly.20261216.6303-linux-x64/t3",
     "fake_identities": {
       "codex_account_id": "acct-FAKE-chatgpt-workspace-0001",
       "openai_user_id": "user-FAKE-openai-0001",
@@ -21,63 +21,18 @@
       "default": {
         "env": {},
         "status": "ok",
-        "ready_seconds": 2.0,
-        "requests": [
-          {
-            "method": "POST",
-            "path": "/batch/"
-          }
-        ],
-        "events": [
-          {
-            "uuid": "01a214b0-3c12-72cc-a667-f640a1f17458",
-            "event": "server.boot.heartbeat",
-            "distinct_id": "3c7004b492b5a94afc346e044161cbf22bb73f50bfc6e5e07808ed7d191fcfd2",
-            "properties": {
-              "threadCount": 0,
-              "projectCount": 0,
-              "installId": "3c7004b492b5a94afc346e044161cbf22bb73f50bfc6e5e07808ed7d191fcfd2",
-              "$process_person_profile": false,
-              "platform": "linux",
-              "arch": "x64",
-              "t3CodeVersion": "0.1.13-nightly.20261125.5258",
-              "telemetryChannel": "nightly",
-              "clientType": "cli-web-client",
-              "serverOs": "Linux",
-              "serverArch": "x64",
-              "serverAppVersion": "0.1.13-nightly.20261125.5258",
-              "serverMode": "web"
-            },
-            "timestamp": "2026-11-25T21:50:23.762Z"
-          }
-        ],
+        "ready_seconds": 1.5,
+        "requests": [],
+        "events": [],
         "spans": {
           "AnalyticsService.record": 1,
           "AnalyticsService.sendBatch": 1
         },
         "server_log_tail": "",
         "analysis": {
-          "event_names": [
-            "server.boot.heartbeat"
-          ],
-          "property_keys": [
-            "$process_person_profile",
-            "arch",
-            "clientType",
-            "installId",
-            "platform",
-            "projectCount",
-            "serverAppVersion",
-            "serverArch",
-            "serverMode",
-            "serverOs",
-            "t3CodeVersion",
-            "telemetryChannel",
-            "threadCount"
-          ],
-          "distinct_id_is_sha256_of": [
-            "other"
-          ],
+          "event_names": [],
+          "property_keys": [],
+          "distinct_id_is_sha256_of": [],
           "owner_ids_are_sha256_of": {},
           "raw_identifier_in_payload": false
         }
@@ -87,7 +42,7 @@
           "T3CODE_TELEMETRY_ENABLED": "false"
         },
         "status": "ok",
-        "ready_seconds": 2.0,
+        "ready_seconds": 1.5,
         "requests": [],
         "events": [],
         "spans": {
@@ -108,7 +63,7 @@
           "DO_NOT_TRACK": "1"
         },
         "status": "ok",
-        "ready_seconds": 2.0,
+        "ready_seconds": 1.5,
         "requests": [],
         "events": [],
         "spans": {
@@ -126,12 +81,12 @@
       }
     },
     "verdict": {
-      "default_uploads": true,
+      "default_uploads": false,
       "optout_blocks_upload": true,
       "do_not_track_honored": true,
       "otel_sdk_disabled_blocks_upload": null
     },
-    "exit_code": 0
+    "exit_code": 11
   },
   "policy": {
     "server_started": true,
@@ -172,9 +127,11 @@
     "policy_has_telemetry_and_connect": true,
     "docs_document_optout": true
   },
-  "status": "verified",
+  "status": "inconclusive",
   "critical": [],
-  "warnings": [],
+  "warnings": [
+    "inconclusive: the default run did not upload or a server did not start; the test may need updating"
+  ],
   "notes": [
     "T3 Code's own code now mentions DO_NOT_TRACK"
   ]
