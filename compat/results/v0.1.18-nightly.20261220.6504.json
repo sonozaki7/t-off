@@ -1,16 +1,16 @@
 {
-  "tag": "v0.1.14-nightly.20261203.5637",
+  "tag": "v0.1.18-nightly.20261220.6504",
   "channel": "nightly",
-  "checked_at": "2026-12-03T07:48:49+00:00",
+  "checked_at": "2026-12-20T05:17:16+00:00",
   "platform": "linux-x64",
-  "asset": "t3-0.1.14-nightly.20261203.5637-linux-x64.tar.gz",
-  "sha256": "92360f33b4ed22647f66037a49ac7b9da5c87a2fe7cada25357f51c46b92e054",
+  "asset": "t3-0.1.18-nightly.20261220.6504-linux-x64.tar.gz",
+  "sha256": "70bed853476aff9f0f574383225e70a060d6e27c3e9c68e66817ced8fd850f09",
   "binary_endpoints": [
     "ingest.t3.codes",
     "us-east-1.aws.edge.axiom.co"
   ],
   "probe": {
-    "t3": "/tmp/t-off-watchdog-5afvlpax/v0.1.14-nightly.20261203.5637/x/t3-0.1.14-nightly.20261203.5637-linux-x64/t3",
+    "t3": "/tmp/t-off-watchdog-1xcw1nrj/v0.1.18-nightly.20261220.6504/x/t3-0.1.18-nightly.20261220.6504-linux-x64/t3",
     "fake_identities": {
       "codex_account_id": "acct-FAKE-chatgpt-workspace-0001",
       "openai_user_id": "user-FAKE-openai-0001",
