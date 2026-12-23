@@ -20,9 +20,9 @@
       "attempts": 3
     },
     "nightly": {
-      "tag": "v0.1.18-nightly.20261223.6670",
+      "tag": "v0.1.18-nightly.20261223.6683",
       "channel": "nightly",
-      "checked_at": "2026-12-23T14:01:22+00:00",
+      "checked_at": "2026-12-23T23:13:54+00:00",
       "status": "inconclusive",
       "optout_blocks_upload": true,
       "default_uploads": false,
@@ -40,6 +40,25 @@
     }
   },
   "history": [
+    {
+      "tag": "v0.1.18-nightly.20261223.6683",
+      "channel": "nightly",
+      "checked_at": "2026-12-23T23:13:54+00:00",
+      "status": "inconclusive",
+      "optout_blocks_upload": true,
+      "default_uploads": false,
+      "do_not_track_honored": true,
+      "policy_accepted": true,
+      "boot_events": [],
+      "critical": [],
+      "warnings": [
+        "inconclusive: the default run did not upload or a server did not start; the test may need updating"
+      ],
+      "notes": [
+        "T3 Code's own code now mentions DO_NOT_TRACK"
+      ],
+      "attempts": 1
+    },
     {
       "tag": "v0.1.18-nightly.20261223.6670",
       "channel": "nightly",
@@ -650,25 +669,6 @@
       "attempts": 3
     },
     {
-      "tag": "v0.1.16-nightly.20261209.5954",
-      "channel": "nightly",
-      "checked_at": "2026-12-09T11:43:45+00:00",
-      "status": "inconclusive",
-      "optout_blocks_upload": true,
-      "default_uploads": false,
-      "do_not_track_honored": true,
-      "policy_accepted": true,
-      "boot_events": [],
-      "critical": [],
-      "warnings": [
-        "inconclusive: the default run did not upload or a server did not start; the test may need updating"
-      ],
-      "notes": [
-        "T3 Code's own code now mentions DO_NOT_TRACK"
-      ],
-      "attempts": 1
-    },
-    {
       "tag": "v0.1.14",
       "channel": "stable",
       "checked_at": "2026-12-06T20:42:36+00:00",
@@ -906,45 +906,6 @@
       ]
     },
     "v0.1.15": {
-      "source": {
-        "server_reads_optout": [
-          "apps/server/src/telemetry/AnalyticsService.ts"
-        ],
-        "relay_tracing_reads_optout": [
-          "packages/shared/src/otelEnvironment.ts"
-        ],
-        "desktop_forwards_optout_from_login_shell": [
-          "apps/desktop/src/backend/DesktopBackendConfiguration.ts",
-          "apps/desktop/src/shell/DesktopShellEnvironment.ts"
-        ],
-        "service_env_supported": true,
-        "telemetry_hosts": [
-          "ingest.t3.codes"
-        ],
-        "events": [
-          "agent.feedback",
-          "client.thread.started",
-          "client.turn.requested",
-          "feature.used",
-          "mcp.delegated_task.finished",
-          "mcp.tool.invoked",
-          "provider.request.completed",
-          "provider.turn.completed",
-          "server.boot.heartbeat"
-        ],
-        "identity_sources": [],
-        "honors_do_not_track": true,
-        "custom_model_names_filtered": true,
-        "policy_schema_v1": true,
-        "policy_has_telemetry_and_connect": true,
-        "docs_document_optout": true
-      },
-      "binary_endpoints": [
-        "ingest.t3.codes",
-        "us-east-1.aws.edge.axiom.co"
-      ]
-    },
-    "v0.1.16-nightly.20261209.5954": {
       "source": {
         "server_reads_optout": [
           "apps/server/src/telemetry/AnalyticsService.ts"
@@ -2203,7 +2164,49 @@
         "ingest.t3.codes",
         "us-east-1.aws.edge.axiom.co"
       ]
+    },
+    "v0.1.18-nightly.20261223.6683": {
+      "source": {
+        "server_reads_optout": [],
+        "relay_tracing_reads_optout": [
+          "packages/shared/src/otelEnvironment.ts"
+        ],
+        "desktop_forwards_optout_from_login_shell": [
+          "apps/desktop/src/backend/DesktopBackendConfiguration.ts",
+          "apps/desktop/src/shell/DesktopShellEnvironment.ts"
+        ],
+        "service_env_supported": true,
+        "telemetry_hosts": [
+          "ingest.t3.codes"
+        ],
+        "events": [
+          "agent.feedback",
+          "app.crashed",
+          "client.thread.started",
+          "client.turn.requested",
+          "feature.used",
+          "mcp.delegated_task.finished",
+          "mcp.tool.invoked",
+          "perf.signal",
+          "provider.request.completed",
+          "provider.session.crashed",
+          "provider.turn.completed",
+          "server.boot.heartbeat",
+          "server.perf.summary",
+          "server.update.settled"
+        ],
+        "identity_sources": [],
+        "honors_do_not_track": true,
+        "custom_model_names_filtered": true,
+        "policy_schema_v1": true,
+        "policy_has_telemetry_and_connect": true,
+        "docs_document_optout": true
+      },
+      "binary_endpoints": [
+        "ingest.t3.codes",
+        "us-east-1.aws.edge.axiom.co"
+      ]
     }
   },
-  "updated_at": "2026-12-23T14:03:43+00:00"
+  "updated_at": "2026-12-23T23:16:13+00:00"
 }
