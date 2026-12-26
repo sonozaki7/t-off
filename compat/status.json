@@ -3,7 +3,7 @@
     "stable": {
       "tag": "v0.1.18",
       "channel": "stable",
-      "checked_at": "2026-12-26T06:12:48+00:00",
+      "checked_at": "2026-12-26T13:26:31+00:00",
       "status": "inconclusive",
       "optout_blocks_upload": true,
       "default_uploads": false,
@@ -15,15 +15,14 @@
         "inconclusive: the default run did not upload or a server did not start; the test may need updating"
       ],
       "notes": [
-        "new analytics events: app.crashed, perf.signal, provider.session.crashed, server.perf.summary, server.update.settled",
         "T3 Code's own code now mentions DO_NOT_TRACK"
       ],
-      "attempts": 1
+      "attempts": 2
     },
     "nightly": {
-      "tag": "v0.1.18-nightly.20261226.6805",
+      "tag": "v0.1.19-nightly.20261226.6833",
       "channel": "nightly",
-      "checked_at": "2026-12-26T06:15:09+00:00",
+      "checked_at": "2026-12-26T13:28:48+00:00",
       "status": "inconclusive",
       "optout_blocks_upload": true,
       "default_uploads": false,
@@ -42,9 +41,9 @@
   },
   "history": [
     {
-      "tag": "v0.1.18-nightly.20261226.6805",
+      "tag": "v0.1.19-nightly.20261226.6833",
       "channel": "nightly",
-      "checked_at": "2026-12-26T06:15:09+00:00",
+      "checked_at": "2026-12-26T13:28:48+00:00",
       "status": "inconclusive",
       "optout_blocks_upload": true,
       "default_uploads": false,
@@ -63,7 +62,7 @@
     {
       "tag": "v0.1.18",
       "channel": "stable",
-      "checked_at": "2026-12-26T06:12:48+00:00",
+      "checked_at": "2026-12-26T13:26:31+00:00",
       "status": "inconclusive",
       "optout_blocks_upload": true,
       "default_uploads": false,
@@ -75,7 +74,25 @@
         "inconclusive: the default run did not upload or a server did not start; the test may need updating"
       ],
       "notes": [
-        "new analytics events: app.crashed, perf.signal, provider.session.crashed, server.perf.summary, server.update.settled",
+        "T3 Code's own code now mentions DO_NOT_TRACK"
+      ],
+      "attempts": 2
+    },
+    {
+      "tag": "v0.1.18-nightly.20261226.6805",
+      "channel": "nightly",
+      "checked_at": "2026-12-26T06:15:09+00:00",
+      "status": "inconclusive",
+      "optout_blocks_upload": true,
+      "default_uploads": false,
+      "do_not_track_honored": true,
+      "policy_accepted": true,
+      "boot_events": [],
+      "critical": [],
+      "warnings": [
+        "inconclusive: the default run did not upload or a server did not start; the test may need updating"
+      ],
+      "notes": [
         "T3 Code's own code now mentions DO_NOT_TRACK"
       ],
       "attempts": 1
@@ -633,25 +650,6 @@
       "attempts": 1
     },
     {
-      "tag": "v0.1.17-nightly.20261214.6214",
-      "channel": "nightly",
-      "checked_at": "2026-12-14T14:32:41+00:00",
-      "status": "inconclusive",
-      "optout_blocks_upload": true,
-      "default_uploads": false,
-      "do_not_track_honored": true,
-      "policy_accepted": true,
-      "boot_events": [],
-      "critical": [],
-      "warnings": [
-        "inconclusive: the default run did not upload or a server did not start; the test may need updating"
-      ],
-      "notes": [
-        "T3 Code's own code now mentions DO_NOT_TRACK"
-      ],
-      "attempts": 1
-    },
-    {
       "tag": "v0.1.16",
       "channel": "stable",
       "checked_at": "2026-12-14T14:30:22+00:00",
@@ -966,45 +964,6 @@
       ]
     },
     "v0.1.16": {
-      "source": {
-        "server_reads_optout": [
-          "apps/server/src/telemetry/AnalyticsService.ts"
-        ],
-        "relay_tracing_reads_optout": [
-          "packages/shared/src/otelEnvironment.ts"
-        ],
-        "desktop_forwards_optout_from_login_shell": [
-          "apps/desktop/src/backend/DesktopBackendConfiguration.ts",
-          "apps/desktop/src/shell/DesktopShellEnvironment.ts"
-        ],
-        "service_env_supported": true,
-        "telemetry_hosts": [
-          "ingest.t3.codes"
-        ],
-        "events": [
-          "agent.feedback",
-          "client.thread.started",
-          "client.turn.requested",
-          "feature.used",
-          "mcp.delegated_task.finished",
-          "mcp.tool.invoked",
-          "provider.request.completed",
-          "provider.turn.completed",
-          "server.boot.heartbeat"
-        ],
-        "identity_sources": [],
-        "honors_do_not_track": true,
-        "custom_model_names_filtered": true,
-        "policy_schema_v1": true,
-        "policy_has_telemetry_and_connect": true,
-        "docs_document_optout": true
-      },
-      "binary_endpoints": [
-        "ingest.t3.codes",
-        "us-east-1.aws.edge.axiom.co"
-      ]
-    },
-    "v0.1.17-nightly.20261214.6214": {
       "source": {
         "server_reads_optout": [
           "apps/server/src/telemetry/AnalyticsService.ts"
@@ -2287,7 +2246,49 @@
         "ingest.t3.codes",
         "us-east-1.aws.edge.axiom.co"
       ]
+    },
+    "v0.1.19-nightly.20261226.6833": {
+      "source": {
+        "server_reads_optout": [],
+        "relay_tracing_reads_optout": [
+          "packages/shared/src/otelEnvironment.ts"
+        ],
+        "desktop_forwards_optout_from_login_shell": [
+          "apps/desktop/src/backend/DesktopBackendConfiguration.ts",
+          "apps/desktop/src/shell/DesktopShellEnvironment.ts"
+        ],
+        "service_env_supported": true,
+        "telemetry_hosts": [
+          "ingest.t3.codes"
+        ],
+        "events": [
+          "agent.feedback",
+          "app.crashed",
+          "client.thread.started",
+          "client.turn.requested",
+          "feature.used",
+          "mcp.delegated_task.finished",
+          "mcp.tool.invoked",
+          "perf.signal",
+          "provider.request.completed",
+          "provider.session.crashed",
+          "provider.turn.completed",
+          "server.boot.heartbeat",
+          "server.perf.summary",
+          "server.update.settled"
+        ],
+        "identity_sources": [],
+        "honors_do_not_track": true,
+        "custom_model_names_filtered": true,
+        "policy_schema_v1": true,
+        "policy_has_telemetry_and_connect": true,
+        "docs_document_optout": true
+      },
+      "binary_endpoints": [
+        "ingest.t3.codes",
+        "us-east-1.aws.edge.axiom.co"
+      ]
     }
   },
-  "updated_at": "2026-12-26T06:17:31+00:00"
+  "updated_at": "2026-12-26T13:31:09+00:00"
 }

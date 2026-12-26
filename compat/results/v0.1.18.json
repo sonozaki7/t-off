@@ -1,7 +1,7 @@
 {
   "tag": "v0.1.18",
   "channel": "stable",
-  "checked_at": "2026-12-26T06:12:48+00:00",
+  "checked_at": "2026-12-26T13:26:31+00:00",
   "platform": "linux-x64",
   "asset": "t3-0.1.18-linux-x64.tar.gz",
   "sha256": "f0e117ca1fd9319a6161db432f99db7f51ef26d59e1efdb5dd3001eab97f75b2",
@@ -10,7 +10,7 @@
     "us-east-1.aws.edge.axiom.co"
   ],
   "probe": {
-    "t3": "/tmp/t-off-watchdog-8yc22r1x/v0.1.18/x/t3-linux-x64/t3",
+    "t3": "/tmp/t-off-watchdog-e0oa_p4u/v0.1.18/x/t3-linux-x64/t3",
     "fake_identities": {
       "codex_account_id": "acct-FAKE-chatgpt-workspace-0001",
       "openai_user_id": "user-FAKE-openai-0001",
@@ -136,7 +136,6 @@
     "inconclusive: the default run did not upload or a server did not start; the test may need updating"
   ],
   "notes": [
-    "new analytics events: app.crashed, perf.signal, provider.session.crashed, server.perf.summary, server.update.settled",
     "T3 Code's own code now mentions DO_NOT_TRACK"
   ]
 }
