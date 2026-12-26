@@ -6,6 +6,8 @@ Codex/Claude logins and a local analytics sink (see [lab/probe.py](lab/probe.py)
 
 | Release | Channel | Checked (UTC) | Result | Opt-out stops uploads | Tailnet policy works | DO_NOT_TRACK honored |
 |---|---|---|---|---|---|---|
+| [v0.1.18-nightly.20261226.6805](https://github.com/pingdotgg/t3code/releases/tag/v0.1.18-nightly.20261226.6805) | nightly | 2026-12-26 06:15 | inconclusive | yes | yes | yes |
+| [v0.1.18](https://github.com/pingdotgg/t3code/releases/tag/v0.1.18) | stable | 2026-12-26 06:12 | inconclusive | yes | yes | yes |
 | [v0.1.18-nightly.20261225.6787](https://github.com/pingdotgg/t3code/releases/tag/v0.1.18-nightly.20261225.6787) | nightly | 2026-12-25 18:49 | inconclusive | yes | yes | yes |
 | [v0.1.18-nightly.20261225.6761](https://github.com/pingdotgg/t3code/releases/tag/v0.1.18-nightly.20261225.6761) | nightly | 2026-12-25 06:25 | inconclusive | yes | yes | yes |
 | [v0.1.18-nightly.20261224.6746](https://github.com/pingdotgg/t3code/releases/tag/v0.1.18-nightly.20261224.6746) | nightly | 2026-12-24 23:04 | inconclusive | yes | yes | yes |
@@ -37,26 +39,26 @@ Codex/Claude logins and a local analytics sink (see [lab/probe.py](lab/probe.py)
 | [v0.1.17-nightly.20261215.6253](https://github.com/pingdotgg/t3code/releases/tag/v0.1.17-nightly.20261215.6253) | nightly | 2026-12-15 14:09 | inconclusive | yes | yes | yes |
 | [v0.1.17-nightly.20261214.6214](https://github.com/pingdotgg/t3code/releases/tag/v0.1.17-nightly.20261214.6214) | nightly | 2026-12-14 14:32 | inconclusive | yes | yes | yes |
 | [v0.1.16](https://github.com/pingdotgg/t3code/releases/tag/v0.1.16) | stable | 2026-12-14 14:30 | inconclusive | yes | yes | yes |
-| [v0.1.17-nightly.20261213.6171](https://github.com/pingdotgg/t3code/releases/tag/v0.1.17-nightly.20261213.6171) | nightly | 2026-12-13 21:58 | inconclusive | yes | yes | yes |
 | [v0.1.15](https://github.com/pingdotgg/t3code/releases/tag/v0.1.15) | stable | 2026-12-10 03:19 | inconclusive | yes | yes | yes |
 | [v0.1.14](https://github.com/pingdotgg/t3code/releases/tag/v0.1.14) | stable | 2026-12-06 20:42 | inconclusive | yes | yes | yes |
 | [v0.1.13](https://github.com/pingdotgg/t3code/releases/tag/v0.1.13) | stable | 2026-11-27 21:27 | inconclusive | yes | yes | yes |
 | [v0.1.12](https://github.com/pingdotgg/t3code/releases/tag/v0.1.12) | stable | 2026-11-25 08:50 | verified | yes | yes | yes |
 | [v0.1.11](https://github.com/pingdotgg/t3code/releases/tag/v0.1.11) | stable | 2026-11-24 20:08 | verified | yes | yes | **NO** |
 
-## Latest stable: v0.1.17
+## Latest stable: v0.1.18
 
 - Warning: inconclusive: the default run did not upload or a server did not start; the test may need updating
+- Note: new analytics events: app.crashed, perf.signal, provider.session.crashed, server.perf.summary, server.update.settled
 - Note: T3 Code's own code now mentions DO_NOT_TRACK
 
 - Analytics endpoints compiled into the release: `ingest.t3.codes`, `us-east-1.aws.edge.axiom.co`
 - Analytics hosts in the telemetry source: `ingest.t3.codes`
-- Analytics events in the source (9): `agent.feedback`, `client.thread.started`, `client.turn.requested`, `feature.used`, `mcp.delegated_task.finished`, `mcp.tool.invoked`, `provider.request.completed`, `provider.turn.completed`, `server.boot.heartbeat`
+- Analytics events in the source (14): `agent.feedback`, `app.crashed`, `client.thread.started`, `client.turn.requested`, `feature.used`, `mcp.delegated_task.finished`, `mcp.tool.invoked`, `perf.signal`, `provider.request.completed`, `provider.session.crashed`, `provider.turn.completed`, `server.boot.heartbeat`, `server.perf.summary`, `server.update.settled`
 - Files the telemetry identity code reads: none found
 - Custom model names kept out of analytics: yes
 - Upstream docs describe `T3CODE_TELEMETRY_ENABLED=false`: yes
 
-## Latest nightly: v0.1.18-nightly.20261225.6787
+## Latest nightly: v0.1.18-nightly.20261226.6805
 
 - Warning: inconclusive: the default run did not upload or a server did not start; the test may need updating
 - Note: T3 Code's own code now mentions DO_NOT_TRACK
