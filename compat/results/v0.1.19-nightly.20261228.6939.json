@@ -1,16 +1,16 @@
 {
-  "tag": "v0.1.17-nightly.20261217.6386",
+  "tag": "v0.1.19-nightly.20261228.6939",
   "channel": "nightly",
-  "checked_at": "2026-12-17T22:14:56+00:00",
+  "checked_at": "2026-12-28T22:42:29+00:00",
   "platform": "linux-x64",
-  "asset": "t3-0.1.17-nightly.20261217.6386-linux-x64.tar.gz",
-  "sha256": "3ebf82cdeb63d792a132bfe1844155e952582d4924f17d003a605601ba3f2a22",
+  "asset": "t3-0.1.19-nightly.20261228.6939-linux-x64.tar.gz",
+  "sha256": "f6ef844a40bc6af925ebb35f98974826934abe800aed2f191ba7609f57d35e2f",
   "binary_endpoints": [
     "ingest.t3.codes",
     "us-east-1.aws.edge.axiom.co"
   ],
   "probe": {
-    "t3": "/tmp/t-off-watchdog-_vurieb2/v0.1.17-nightly.20261217.6386/x/t3-0.1.17-nightly.20261217.6386-linux-x64/t3",
+    "t3": "/tmp/t-off-watchdog-hta972mf/v0.1.19-nightly.20261228.6939/x/t3-linux-x64/t3",
     "fake_identities": {
       "codex_account_id": "acct-FAKE-chatgpt-workspace-0001",
       "openai_user_id": "user-FAKE-openai-0001",
@@ -26,7 +26,7 @@
         "events": [],
         "spans": {
           "AnalyticsService.record": 1,
-          "AnalyticsService.sendBatch": 1
+          "AnalyticsService.sendBatch": 0
         },
         "server_log_tail": "",
         "analysis": {
@@ -46,7 +46,7 @@
         "requests": [],
         "events": [],
         "spans": {
-          "AnalyticsService.record": 1,
+          "AnalyticsService.record": 0,
           "AnalyticsService.sendBatch": 0
         },
         "server_log_tail": "",
@@ -67,7 +67,7 @@
         "requests": [],
         "events": [],
         "spans": {
-          "AnalyticsService.record": 1,
+          "AnalyticsService.record": 0,
           "AnalyticsService.sendBatch": 0
         },
         "server_log_tail": "",
@@ -95,9 +95,7 @@
     "server_log_tail": ""
   },
   "source": {
-    "server_reads_optout": [
-      "apps/server/src/telemetry/AnalyticsService.ts"
-    ],
+    "server_reads_optout": [],
     "relay_tracing_reads_optout": [
       "packages/shared/src/otelEnvironment.ts"
     ],
@@ -111,14 +109,19 @@
     ],
     "events": [
       "agent.feedback",
+      "app.crashed",
       "client.thread.started",
       "client.turn.requested",
       "feature.used",
       "mcp.delegated_task.finished",
       "mcp.tool.invoked",
+      "perf.signal",
       "provider.request.completed",
+      "provider.session.crashed",
       "provider.turn.completed",
-      "server.boot.heartbeat"
+      "server.boot.heartbeat",
+      "server.perf.summary",
+      "server.update.settled"
     ],
     "identity_sources": [],
     "honors_do_not_track": true,
