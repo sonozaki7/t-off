@@ -1,16 +1,16 @@
 {
-  "tag": "v0.1.18-nightly.20261220.6504",
+  "tag": "v0.1.19-nightly.20270101.7111",
   "channel": "nightly",
-  "checked_at": "2026-12-20T05:17:16+00:00",
+  "checked_at": "2027-01-01T07:14:22+00:00",
   "platform": "linux-x64",
-  "asset": "t3-0.1.18-nightly.20261220.6504-linux-x64.tar.gz",
-  "sha256": "70bed853476aff9f0f574383225e70a060d6e27c3e9c68e66817ced8fd850f09",
+  "asset": "t3-0.1.19-nightly.20270101.7111-linux-x64.tar.gz",
+  "sha256": "669e5880b485c7e1a9bd98c267386b1a136eac881b824483d8e8fb0b698722bb",
   "binary_endpoints": [
     "ingest.t3.codes",
     "us-east-1.aws.edge.axiom.co"
   ],
   "probe": {
-    "t3": "/tmp/t-off-watchdog-1xcw1nrj/v0.1.18-nightly.20261220.6504/x/t3-0.1.18-nightly.20261220.6504-linux-x64/t3",
+    "t3": "/tmp/t-off-watchdog-4bumxfgg/v0.1.19-nightly.20270101.7111/x/t3-linux-x64/t3",
     "fake_identities": {
       "codex_account_id": "acct-FAKE-chatgpt-workspace-0001",
       "openai_user_id": "user-FAKE-openai-0001",
@@ -21,12 +21,12 @@
       "default": {
         "env": {},
         "status": "ok",
-        "ready_seconds": 1.0,
+        "ready_seconds": 1.5,
         "requests": [],
         "events": [],
         "spans": {
           "AnalyticsService.record": 1,
-          "AnalyticsService.sendBatch": 1
+          "AnalyticsService.sendBatch": 0
         },
         "server_log_tail": "",
         "analysis": {
@@ -42,11 +42,11 @@
           "T3CODE_TELEMETRY_ENABLED": "false"
         },
         "status": "ok",
-        "ready_seconds": 1.0,
+        "ready_seconds": 1.5,
         "requests": [],
         "events": [],
         "spans": {
-          "AnalyticsService.record": 1,
+          "AnalyticsService.record": 0,
           "AnalyticsService.sendBatch": 0
         },
         "server_log_tail": "",
@@ -63,11 +63,11 @@
           "DO_NOT_TRACK": "1"
         },
         "status": "ok",
-        "ready_seconds": 1.0,
+        "ready_seconds": 1.5,
         "requests": [],
         "events": [],
         "spans": {
-          "AnalyticsService.record": 1,
+          "AnalyticsService.record": 0,
           "AnalyticsService.sendBatch": 0
         },
         "server_log_tail": "",
@@ -95,9 +95,7 @@
     "server_log_tail": ""
   },
   "source": {
-    "server_reads_optout": [
-      "apps/server/src/telemetry/AnalyticsService.ts"
-    ],
+    "server_reads_optout": [],
     "relay_tracing_reads_optout": [
       "packages/shared/src/otelEnvironment.ts"
     ],
@@ -111,14 +109,19 @@
     ],
     "events": [
       "agent.feedback",
+      "app.crashed",
       "client.thread.started",
       "client.turn.requested",
       "feature.used",
       "mcp.delegated_task.finished",
       "mcp.tool.invoked",
+      "perf.signal",
       "provider.request.completed",
+      "provider.session.crashed",
       "provider.turn.completed",
-      "server.boot.heartbeat"
+      "server.boot.heartbeat",
+      "server.perf.summary",
+      "server.update.settled"
     ],
     "identity_sources": [],
     "honors_do_not_track": true,
